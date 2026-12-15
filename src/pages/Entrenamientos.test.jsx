@@ -9,8 +9,8 @@ jest.mock("../services/entrenamientosApi", () => ({
 
 const lista = [
   {
-    id: "hiit-cardio",
-    titulo: "HIIT Cardio",
+    id: "dance-fit",
+    titulo: "Dance Fit",
     duracion: 30,
     categoria: "Cardio",
     nivel: "Intermedio",
@@ -29,7 +29,7 @@ describe("Entrenamientos", () => {
     obtenerEntrenamientos.mockResolvedValue(lista)
     renderizar()
     expect(screen.getByText(/consultando entrenamientos/i)).toBeInTheDocument()
-    expect(await screen.findByText("HIIT Cardio")).toBeInTheDocument()
+    expect(await screen.findByText("Dance Fit")).toBeInTheDocument()
   })
 
   test("permite simular error y recuperar", async () => {
@@ -39,7 +39,7 @@ describe("Entrenamientos", () => {
       .mockResolvedValueOnce(lista)
 
     renderizar()
-    expect(await screen.findByText("HIIT Cardio")).toBeInTheDocument()
+    expect(await screen.findByText("Dance Fit")).toBeInTheDocument()
 
     fireEvent.click(screen.getByRole("checkbox", { name: /simular error rest/i }))
     fireEvent.click(screen.getByRole("button", { name: /actualizar entrenamientos/i }))
@@ -48,14 +48,16 @@ describe("Entrenamientos", () => {
 
     fireEvent.click(screen.getByRole("button", { name: /reintentar/i }))
     await waitFor(() => expect(obtenerEntrenamientos).toHaveBeenCalledTimes(3))
-    expect(await screen.findByText("HIIT Cardio")).toBeInTheDocument()
+    expect(await screen.findByText("Dance Fit")).toBeInTheDocument()
   })
 
   test("actualiza sin error cuando la casilla está desmarcada", async () => {
     obtenerEntrenamientos.mockResolvedValue(lista)
     renderizar()
-    expect(await screen.findByText("HIIT Cardio")).toBeInTheDocument()
+    expect(await screen.findByText("Dance Fit")).toBeInTheDocument()
     fireEvent.click(screen.getByRole("button", { name: /actualizar entrenamientos/i }))
     await waitFor(() => expect(obtenerEntrenamientos).toHaveBeenCalledTimes(1))
   })
 })
+
+

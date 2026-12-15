@@ -1,11 +1,11 @@
-﻿jest.mock("./baseUrl", () => ({ BASE_URL: "/" }))
+jest.mock("./baseUrl", () => ({ BASE_URL: "/" }))
 import { obtenerEntrenamientos } from "./entrenamientosApi"
 
 describe("obtenerEntrenamientos", () => {
   afterEach(() => jest.restoreAllMocks())
 
   test("devuelve entrenamientos en respuesta exitosa", async () => {
-    const datos = [{ id: "hiit-cardio" }]
+    const datos = [{ id: "dance-fit" }]
     globalThis.fetch = jest.fn().mockResolvedValue({
       ok: true,
       json: jest.fn().mockResolvedValue(datos)
@@ -28,10 +28,10 @@ describe("obtenerEntrenamientos", () => {
     await expect(obtenerEntrenamientos()).rejects.toThrow("No fue posible obtener los entrenamientos.")
   })
 
-  test("mantiene mensaje por defecto sin JSON vÃ¡lido", async () => {
+  test("mantiene mensaje por defecto sin JSON válido", async () => {
     globalThis.fetch = jest.fn().mockResolvedValue({
       ok: false,
-      json: jest.fn().mockRejectedValue(new Error("JSON invÃ¡lido"))
+      json: jest.fn().mockRejectedValue(new Error("JSON inválido"))
     })
     await expect(obtenerEntrenamientos()).rejects.toThrow("No fue posible obtener los entrenamientos.")
   })
@@ -50,4 +50,6 @@ describe("obtenerEntrenamientos", () => {
     await expect(obtenerEntrenamientos()).rejects.toMatchObject({ name: "AbortError" })
   })
 })
+
+
 

@@ -67,7 +67,7 @@ function EntrenamientoDetalle() {
             {entrenamiento.descripcion}
           </Typography>
           <Typography fontWeight={700}>
-            {entrenamiento.duracion} minutos · {entrenamiento.calorias} calorías estimadas
+            {entrenamiento.duracion} minutos · {entrenamiento.calorias} calorias estimadas
           </Typography>
         </CardContent>
       </Card>
@@ -95,3 +95,4 @@ function EntrenamientoDetalle() {
 }
 
 export default EntrenamientoDetalle
+

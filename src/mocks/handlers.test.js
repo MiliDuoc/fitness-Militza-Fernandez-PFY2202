@@ -13,7 +13,7 @@ describe("MSW Fitness", () => {
     const datos = await respuesta.json()
     expect(respuesta.status).toBe(200)
     expect(datos).toHaveLength(4)
-    expect(datos[0].titulo).toBe("HIIT Cardio")
+    expect(datos[0].titulo).toBe("Dance Fit")
   })
 
   test("REST responde 500 simulado", async () => {
@@ -31,12 +31,12 @@ describe("MSW Fitness", () => {
         query: `query GetEntrenamientoDetalle($id: String!) {
           entrenamiento(id: $id) { titulo calorias ejercicios { nombre series repeticiones } }
         }`,
-        variables: { id: "hiit-cardio" }
+        variables: { id: "dance-fit" }
       })
     })
     const resultado = await respuesta.json()
-    expect(resultado.data.entrenamiento.calorias).toBe(320)
-    expect(resultado.data.entrenamiento.ejercicios[0].nombre).toBe("Jumping jacks")
+    expect(resultado.data.entrenamiento.calorias).toBe(280)
+    expect(resultado.data.entrenamiento.ejercicios[0].nombre).toBe("Paso lateral")
   })
 
   test("GraphQL informa entrenamiento inexistente", async () => {
@@ -54,3 +54,5 @@ describe("MSW Fitness", () => {
     expect(resultado.errors[0].message).toBe("Entrenamiento no encontrado.")
   })
 })
+
+

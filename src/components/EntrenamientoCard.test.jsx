@@ -3,8 +3,8 @@ import { MemoryRouter } from "react-router-dom"
 import EntrenamientoCard from "./EntrenamientoCard"
 
 const entrenamiento = {
-  id: "hiit-cardio",
-  titulo: "HIIT Cardio",
+  id: "dance-fit",
+  titulo: "Dance Fit",
   duracion: 30,
   categoria: "Cardio",
   nivel: "Intermedio",
@@ -19,10 +19,13 @@ describe("EntrenamientoCard", () => {
       </MemoryRouter>
     )
 
-    expect(screen.getByText("HIIT Cardio")).toBeInTheDocument()
+    expect(screen.getByText("Dance Fit")).toBeInTheDocument()
     expect(screen.getByText("Cardio")).toBeInTheDocument()
     expect(screen.getByText("Duración: 30 minutos")).toBeInTheDocument()
     expect(screen.getByRole("link", { name: /ver detalle/i }))
-      .toHaveAttribute("href", "/entrenamiento/hiit-cardio")
+      .toHaveAttribute("href", "/entrenamiento/dance-fit")
   })
 })
+
+
+

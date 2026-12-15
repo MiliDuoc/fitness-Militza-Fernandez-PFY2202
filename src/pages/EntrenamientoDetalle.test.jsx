@@ -9,7 +9,7 @@ jest.mock("@apollo/client/react", () => ({
 
 function renderizar() {
   return render(
-    <MemoryRouter initialEntries={["/entrenamiento/hiit-cardio"]}>
+    <MemoryRouter initialEntries={["/entrenamiento/dance-fit"]}>
       <Routes>
         <Route path="/entrenamiento/:id" element={<EntrenamientoDetalle />} />
       </Routes>
@@ -44,31 +44,34 @@ describe("EntrenamientoDetalle", () => {
     expect(screen.getByText("Entrenamiento no encontrado.")).toBeInTheDocument()
   })
 
-  test("muestra detalle, ejercicios y calorías", () => {
+  test("muestra detalle, ejercicios y calorias", () => {
     useQuery.mockReturnValue({
       loading: false,
       error: undefined,
       refetch: jest.fn(),
       data: {
         entrenamiento: {
-          id: "hiit-cardio",
-          titulo: "HIIT Cardio",
+          id: "dance-fit",
+          titulo: "Dance Fit",
           duracion: 30,
           categoria: "Cardio",
           nivel: "Intermedio",
           descripcion: "Rutina intensa",
-          calorias: 320,
+          calorias: 280,
           ejercicios: [
-            { nombre: "Jumping jacks", series: 4, repeticiones: "40 segundos" },
-            { nombre: "Burpees", series: 4, repeticiones: "12 repeticiones" }
+            { nombre: "Paso lateral", series: 4, repeticiones: "40 segundos" },
+            { nombre: "Rodillas arriba", series: 4, repeticiones: "12 repeticiones" }
           ]
         }
       }
     })
     renderizar()
-    expect(screen.getByText("HIIT Cardio")).toBeInTheDocument()
-    expect(screen.getByText(/320 calorías estimadas/i)).toBeInTheDocument()
-    expect(screen.getByText("Jumping jacks")).toBeInTheDocument()
-    expect(screen.getByText("Burpees")).toBeInTheDocument()
+    expect(screen.getByText("Dance Fit")).toBeInTheDocument()
+    expect(screen.getByText(/280 calorias estimadas/i)).toBeInTheDocument()
+    expect(screen.getByText("Paso lateral")).toBeInTheDocument()
+    expect(screen.getByText("Rodillas arriba")).toBeInTheDocument()
   })
 })
+
+
+

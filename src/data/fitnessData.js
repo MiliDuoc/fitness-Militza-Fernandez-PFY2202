@@ -1,69 +1,73 @@
 export const entrenamientos = [
   {
-    id: "hiit-cardio",
-    titulo: "HIIT Cardio",
-    duracion: 30,
+    id: "dance-fit",
+    titulo: "Dance Fit",
+    duracion: 35,
     categoria: "Cardio",
-    nivel: "Intermedio",
-    descripcion: "Intervalos de alta intensidad para mejorar resistencia y capacidad cardiovascular."
+    nivel: "Inicial",
+    descripcion: "Rutina dinámica de baile orientada a mejorar resistencia y coordinación."
   },
   {
-    id: "fuerza-total",
-    titulo: "Fuerza Total",
-    duracion: 45,
+    id: "power-bands",
+    titulo: "Power Bands",
+    duracion: 40,
     categoria: "Fuerza",
     nivel: "Intermedio",
-    descripcion: "Rutina de cuerpo completo enfocada en fuerza y control técnico."
+    descripcion: "Entrenamiento de fuerza utilizando bandas elásticas y ejercicios funcionales."
   },
   {
-    id: "movilidad-activa",
-    titulo: "Movilidad Activa",
+    id: "yoga-flow",
+    titulo: "Yoga Flow",
+    duracion: 30,
+    categoria: "Flexibilidad",
+    nivel: "Inicial",
+    descripcion: "Secuencia de movilidad, equilibrio y respiración para mejorar flexibilidad corporal."
+  },
+  {
+    id: "boxing-fitness",
+    titulo: "Boxing Fitness",
     duracion: 25,
-    categoria: "Movilidad",
-    nivel: "Inicial",
-    descripcion: "Sesión suave para mejorar movilidad, postura y rango de movimiento."
-  },
-  {
-    id: "core-express",
-    titulo: "Core Express",
-    duracion: 20,
-    categoria: "Core",
-    nivel: "Inicial",
-    descripcion: "Trabajo breve de zona media para estabilidad y control corporal."
+    categoria: "Cardio",
+    nivel: "Intermedio",
+    descripcion: "Sesión inspirada en boxeo para desarrollar resistencia, coordinación y agilidad."
   }
 ]
 
 export const detallesEntrenamientos = {
-  "hiit-cardio": {
-    calorias: 320,
-    ejercicios: [
-      { nombre: "Jumping jacks", series: 4, repeticiones: "40 segundos" },
-      { nombre: "Mountain climbers", series: 4, repeticiones: "30 segundos" },
-      { nombre: "Burpees", series: 4, repeticiones: "12 repeticiones" }
-    ]
-  },
-  "fuerza-total": {
+  "dance-fit": {
     calorias: 280,
     ejercicios: [
-      { nombre: "Sentadillas", series: 4, repeticiones: "12 repeticiones" },
-      { nombre: "Flexiones", series: 3, repeticiones: "10 repeticiones" },
-      { nombre: "Zancadas", series: 3, repeticiones: "12 por pierna" }
+      { nombre: "Paso lateral", series: 4, repeticiones: "45 segundos" },
+      { nombre: "Rodillas arriba", series: 4, repeticiones: "40 segundos" },
+      { nombre: "Secuencia de baile", series: 3, repeticiones: "2 minutos" }
     ]
   },
-  "movilidad-activa": {
-    calorias: 120,
+
+  "power-bands": {
+    calorias: 260,
     ejercicios: [
-      { nombre: "Rotación torácica", series: 3, repeticiones: "10 por lado" },
-      { nombre: "Movilidad de cadera", series: 3, repeticiones: "12 repeticiones" },
-      { nombre: "Estiramiento dinámico", series: 3, repeticiones: "45 segundos" }
+      { nombre: "Sentadilla con banda", series: 4, repeticiones: "12 repeticiones" },
+      { nombre: "Remo con banda", series: 3, repeticiones: "12 repeticiones" },
+      { nombre: "Press de hombros", series: 3, repeticiones: "10 repeticiones" }
     ]
   },
-  "core-express": {
-    calorias: 160,
+
+  "yoga-flow": {
+    calorias: 140,
     ejercicios: [
-      { nombre: "Plancha", series: 3, repeticiones: "40 segundos" },
-      { nombre: "Dead bug", series: 3, repeticiones: "12 por lado" },
-      { nombre: "Bird dog", series: 3, repeticiones: "10 por lado" }
+      { nombre: "Saludo al sol", series: 3, repeticiones: "5 ciclos" },
+      { nombre: "Postura del guerrero", series: 3, repeticiones: "30 segundos por lado" },
+      { nombre: "Postura del niño", series: 2, repeticiones: "60 segundos" }
+    ]
+  },
+
+  "boxing-fitness": {
+    calorias: 300,
+    ejercicios: [
+      { nombre: "Jab y cross", series: 4, repeticiones: "45 segundos" },
+      { nombre: "Ganchos alternados", series: 4, repeticiones: "30 segundos" },
+      { nombre: "Desplazamiento defensivo", series: 3, repeticiones: "45 segundos" }
     ]
   }
 }
+

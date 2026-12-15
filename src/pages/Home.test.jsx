@@ -10,3 +10,4 @@ describe("Home", () => {
       .toHaveAttribute("href", "/entrenamientos")
   })
 })
+

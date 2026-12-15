@@ -37,3 +37,4 @@ function EntrenamientoCard({ entrenamiento }) {
 }
 
 export default EntrenamientoCard
+

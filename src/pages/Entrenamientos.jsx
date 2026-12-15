@@ -37,7 +37,7 @@ function Entrenamientos() {
         Entrenamientos disponibles
       </Typography>
       <Typography color="text.secondary" sx={{ mb: 3 }}>
-        Selecciona una rutina y consulta sus ejercicios, repeticiones y calorías estimadas.
+        Selecciona una rutina y consulta sus ejercicios, repeticiones y calorias estimadas.
       </Typography>
 
       <Box sx={{ display: "flex", gap: 2, alignItems: "center", flexWrap: "wrap", mb: 3 }}>
@@ -79,3 +79,4 @@ function Entrenamientos() {
 }
 
 export default Entrenamientos
+

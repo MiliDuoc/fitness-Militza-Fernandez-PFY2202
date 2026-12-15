@@ -44,3 +44,4 @@ describe("usePeticion", () => {
     expect(result.current.error).toBeNull()
   })
 })
+

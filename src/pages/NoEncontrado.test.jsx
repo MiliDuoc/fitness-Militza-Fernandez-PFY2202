@@ -9,3 +9,4 @@ describe("NoEncontrado", () => {
     expect(screen.getByRole("link", { name: /volver al inicio/i })).toHaveAttribute("href", "/")
   })
 })
+

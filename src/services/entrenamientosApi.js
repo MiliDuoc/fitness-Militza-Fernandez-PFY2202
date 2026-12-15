@@ -34,3 +34,4 @@ export async function obtenerEntrenamientos({ signal, simularError = false } = {
     throw new Error("No fue posible conectar con el servicio de entrenamientos.")
   }
 }
+

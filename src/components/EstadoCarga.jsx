@@ -12,3 +12,4 @@ function EstadoCarga({ mensaje = "Cargando..." }) {
 }
 
 export default EstadoCarga
+

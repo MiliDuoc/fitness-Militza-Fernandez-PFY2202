@@ -12,3 +12,4 @@ describe("EstadoCarga", () => {
     expect(screen.getByText("Cargando...")).toBeInTheDocument()
   })
 })
+

@@ -13,3 +13,4 @@ describe("App", () => {
     expect(screen.getByText("Contenido fitness")).toBeInTheDocument()
   })
 })
+

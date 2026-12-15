@@ -19,3 +19,4 @@ function ErrorPeticion({ mensaje, onReintentar }) {
 }
 
 export default ErrorPeticion
+
